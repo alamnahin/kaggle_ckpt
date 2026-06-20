@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+setup.py
+kaggle_ckpt/__init__.py
+kaggle_ckpt/atomic_io.py
+kaggle_ckpt/config.py
+kaggle_ckpt/ema.py
+kaggle_ckpt/manager.py
+kaggle_ckpt/metrics.py
+kaggle_ckpt/paths.py
+kaggle_ckpt/state_dict.py
+kaggle_ckpt.egg-info/PKG-INFO
+kaggle_ckpt.egg-info/SOURCES.txt
+kaggle_ckpt.egg-info/dependency_links.txt
+kaggle_ckpt.egg-info/requires.txt
+kaggle_ckpt.egg-info/top_level.txt
+tests/test_kaggle_ckpt.py
